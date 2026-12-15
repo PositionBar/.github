@@ -40,3 +40,10 @@ Learn more: [Local MCP Overview](https://positionbar.com/mcp) · [Local MCP Guid
 - Releases: [PositionBar/releases](https://github.com/PositionBar/releases/releases)
 - Homebrew Tap: [PositionBar/homebrew-tap](https://github.com/PositionBar/homebrew-tap)
 - X: [@PositionBarApp](https://x.com/PositionBarApp)
+
+## Public Repositories
+
+- **[PositionBar/homebrew-tap](https://github.com/PositionBar/homebrew-tap)** — Official Homebrew Cask (`brew install --cask positionbar/tap/positionbar`)
+- **[PositionBar/releases](https://github.com/PositionBar/releases)** — Signed & notarized Universal DMG releases
+- **[PositionBar/positionbar-mcp](https://github.com/PositionBar/positionbar-mcp)** — Built-in Local OAuth 2.1 MCP server docs, 14-tool schema (`tools.json`), client configs & registry manifest
+- **[PositionBar/readonly-portfolio-api-matrix](https://github.com/PositionBar/readonly-portfolio-api-matrix)** — Open factual matrix comparing read-only portfolio API, OAuth & public-address capabilities across all 16 supported venues
