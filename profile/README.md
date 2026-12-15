@@ -43,7 +43,7 @@ Learn more: [Local MCP Overview](https://positionbar.com/mcp) · [Local MCP Guid
 
 ## Public Repositories
 
-- **[PositionBar/homebrew-tap](https://github.com/PositionBar/homebrew-tap)** — Official Homebrew Cask (`brew install --cask positionbar/tap/positionbar`)
-- **[PositionBar/releases](https://github.com/PositionBar/releases)** — Signed & notarized Universal DMG releases
-- **[PositionBar/positionbar-mcp](https://github.com/PositionBar/positionbar-mcp)** — Built-in Local OAuth 2.1 MCP server docs, 14-tool schema (`tools.json`), client configs & registry manifest
-- **[PositionBar/readonly-portfolio-api-matrix](https://github.com/PositionBar/readonly-portfolio-api-matrix)** — Open factual matrix comparing read-only portfolio API, OAuth & public-address capabilities across all 16 supported venues
+- **[PositionBar/homebrew-tap](https://github.com/PositionBar/homebrew-tap)** — Homebrew Cask (`brew install --cask positionbar/tap/positionbar`)
+- **[PositionBar/releases](https://github.com/PositionBar/releases)** — Signed and notarized Universal DMG releases
+- **[PositionBar/skills](https://github.com/PositionBar/skills)** — Agent Skills for Claude Code, Codex, and Cursor (`npx skills add PositionBar/skills`)
+- **[PositionBar/awesome-portfolio-trackers](https://github.com/PositionBar/awesome-portfolio-trackers)** — Curated list of local-first, self-hosted, macOS, on-chain, prediction-market, and brokerage portfolio trackers
